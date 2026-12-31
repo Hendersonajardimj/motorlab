@@ -8,7 +8,7 @@ export const passages=[
  'The experiment lasts twelve seconds. Load starts at four seconds and ends at nine. Watch both motors, the speed graph and the drive trace. The fixed-command motor keeps one drive setting; the feedback motor changes its drive.',
  'Compare the average speeds during the last second of load. Then try an unreachable target. If the motor is already at its drive ceiling, the controller cannot restore the requested speed under that load.',
  'Explain the result as a chain of causes: load changed the motor response, the encoder measured the new speed, and the controller used the speed error to adjust drive. Include what the drive ceiling prevented.',
- 'The local coach checks four selected causal statements. It saves your written note without pretending to understand it. The experiment and your explanation are evidence for this lesson, not proof of real hardware performance.'
+ 'Choose the four statements that fit your run, then check them against its numbers. Your written explanation is saved with the lesson.'
 ];
-export const source=(label,url)=>`<p class="source-note">SOURCE ANCHOR · <a href="${url}" target="_blank" rel="noreferrer">${label} ↗</a><br>Lesson wording is our synthesis, not a quotation.</p>`;
+export const source=(label,url)=>`<p class="source-note">SOURCE · <a href="${url}" target="_blank" rel="noreferrer">${label} ↗</a></p>`;
 export const sentence=i=>`<p class="sentence">${passages[i]}</p>`;

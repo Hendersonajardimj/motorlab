@@ -1,5 +1,4 @@
-// Provider boundary: a future authorized adapter can implement assess(request).
-// This local adapter checks structured causal choices, not free-text semantics.
+// Checks the four chosen statements. The written note is stored, not graded.
 export const deterministicCoach={
  name:'Local rubric',
  assess({cause,action,limits,transfer,note,metrics}){

@@ -17,7 +17,7 @@ test('zero disturbance converges to the target and runs are reproducible',()=>{
  const a=simulate({target:80,load:0}),b=simulate({target:80,load:0});
  assert.deepEqual(a,b);assert.ok(Math.abs(a.samples.at(-1).feedback-80)<.1);
 });
-test('coaching requires causal choices and never pretends to evaluate prose',()=>{
+test('coaching grades the chosen statements and leaves the note ungraded',()=>{
  const metrics=simulate().metrics;
  assert.equal(deterministicCoach.assess({cause:'command',action:'error',limits:'bounded',transfer:'capacity',note:'looks good',metrics}).complete,false);
  const result=deterministicCoach.assess({cause:'load',action:'error',limits:'bounded',transfer:'capacity',note:'my explanation',metrics});

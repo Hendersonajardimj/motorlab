@@ -1,5 +1,5 @@
 import {ENCODER_MARKS} from './moment.js';
-export const DESCRIPTIONS={motor:'Motor: turns the drive command into rotation. The band glows brighter as drive rises. Electrical and mechanical behaviour is simplified.',wheel:'Wheel: shares the shaft’s angle and carries the load. The brake shoe pictures that load; rotation is shown at one fifth of real speed.',encoder:`Encoder: ${ENCODER_MARKS} marks on the disc pass the pickup as the shaft turns; more marks per second means more speed. Only the feedback controller reads it.`};
+export const DESCRIPTIONS={motor:'Motor: turns the drive command into rotation. The band glows brighter as drive rises.',wheel:'Wheel: shares the shaft’s angle and carries the load. The brake shoe pictures that load; rotation is shown at one fifth of real speed.',encoder:`Encoder: ${ENCODER_MARKS} marks on the disc pass the pickup as the shaft turns; more marks per second means more speed. Only the feedback controller reads it.`};
 const NS='http://www.w3.org/2000/svg',RIGS=[['fixed','FIXED COMMAND',170],['feedback','FEEDBACK',470]];
 // Face-on 2D fallback for browsers without WebGL. Same frame data as the 3D view: wheel and encoder turn together, the shoe shows load, the bar shows drive.
 export function createSchematic(host,{onPart,reduced=false}={}){
